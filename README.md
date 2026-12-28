@@ -3,7 +3,7 @@
 ## Purpose
 
 This chart installs two GitHub Actions runner scale sets through the unchanged
-`gha-runner-scale-set` dependency, version `0.14.2`, from
+`gha-runner-scale-set` dependency from
 `oci://ghcr.io/actions/actions-runner-controller-charts`.
 The wrapper version starts at `1.0.0`. CI publishes it to GHCR.
 
