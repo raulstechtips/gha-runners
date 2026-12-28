@@ -11,6 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- [DEVSECOPS-31](https://raulstechtips.atlassian.net/browse/DEVSECOPS-31)
+  - Remove `appVersion` from `Chart.yaml`. Only the version of the upstream chart is set.
+
 - Dependency updates
   - Upgrade the `gha-runner-scale-set` chart from `0.14.2` to `0.15.1`.
 
